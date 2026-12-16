@@ -1,31 +1,35 @@
 # Roberto Caamano
-**Senior Software Engineer · Financial Services Insights & Data**
+**Senior Software Engineer | Enterprise AI · Agentic Systems · Workflow Automation**
 
 ---
 
-## Tech stack
+## Tech Stack
 
 **AI / GenAI**
 
-`LangChain` `LangGraph` `MCP` `Claude API` `RAG` `PyTorch` `TensorFlow` `Scikit-Learn` `Hugging Face`
+LangChain LangGraph MCP Claude API Claude Code RAG Agentic AI Responsible AI PyTorch TensorFlow Hugging Face Scikit-Learn
 
-**Backend**
+**Backend & Languages**
 
-`Python` `FastAPI` `Flask` `REST APIs` `SSE` `Pydantic` `SQLAlchemy` `Bash`
+Python SQL JavaScript TypeScript FastAPI Flask REST APIs SSE Pydantic SQLAlchemy Pytest
 
-**Cloud & Infra**
+**Cloud & Infrastructure**
 
-`AWS (EC2, RDS, S3, Lambda)` `GCP (Compute Engine, GKE, Vertex AI, BigQuery)` `Azure (AI Foundry, VMs)` `Docker` `Kubernetes (GKE, EKS, self-managed)` `CI/CD` `Linux`
+AWS GCP Azure Docker Kubernetes OpenShift GitHub Actions CI/CD Linux Bash
 
-**Power Platform**
+**Power Platform & Enterprise Integration**
 
-`Power Automate` `Power Apps (Canvas)` `Dataverse` `SharePoint/Graph API Integration`
+Power Automate Power Apps (Canvas) Dataverse SharePoint Microsoft Graph API Jira Cloud REST API
 
-**Data**
+**Data & Storage**
 
-`Pandas` `NumPy` `PostgreSQL` `Redis` `Vector Databases` `SQL` `Matplotlib` `Seaborn`
+PostgreSQL SQL Server MongoDB Redis pgVector Milvus Chroma Pandas NumPy
 
----
+## Education
+
+****M.S. Data Science**** — New Jersey Institute of Technology (2026)
+
+****B.S. Computer Science**** — New Jersey Institute of Technology (2024)
 
 ## Connect
 
